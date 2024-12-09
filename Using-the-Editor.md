@@ -78,5 +78,13 @@ The EFSAdvent interface is divided into 6 main sections:
 ![grafik](https://github.com/user-attachments/assets/89820dbb-798a-4f75-9460-6480806e2640)
 
 - **Actors List: (Green)** Lists all actors in this room and displays them on the canvas when active.
+   - **Level Actors selection:** Selects all actors on the selected layer.
+   - **Select none:** Unchecked all actors.
 - **Actor Attributes: (Red)** Shows and modifies the properties of the selected actor.
+   - **Actor:** Specifies the type of actor.
+   - **Appear om Layer:** Specifies on which of the layers the actor appears.
+   - **Coridinates X/Y:** Defines the position of the actor on the canvas.
+   - **Actor variables:** Each actor has 4 bytes of data that determine the behavior, EFSAdvent offers different views and automatically selects the best one for the actor.
+   - **Delete:** Deletes the selected actor from the Actor list.
+   - **Copy:** Copies the selected actor to the clipboard.
 - **Actor information: (Blue)** Displays information about the currently selected Actor and its known Actor variables.
