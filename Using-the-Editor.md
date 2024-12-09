@@ -1,4 +1,5 @@
-This guide explains how to use EFSAdvent to create or modify levels for *Zelda: Four Swords Adventures*. The editor provides powerful tools for editing rooms, actors, and map layouts. Below, you will find detailed instructions for each aspect of the editor.
+This guide explains how to use EFSAdvent to create or modify levels for *Zelda: Four Swords Adventures*.  
+The editor provides powerful tools for editing rooms, actors, and map layouts. Below, you will find detailed instructions for each aspect of the editor.
 
 ## Editor Overview
 ![Overview](https://github.com/user-attachments/assets/a2d615ba-7657-4da3-9737-e1272c41c427)
@@ -14,6 +15,7 @@ The EFSAdvent interface is divided into 6 main sections:
 - **Info Box (Violet):** Displays information and important events..
 - **Working Directory (Green):** Shows the directory in which the level is located.
 
+---
 ## Menu Bar
 - **File:**
   - **New File:** Creates a new level project.
@@ -40,6 +42,7 @@ The EFSAdvent interface is divided into 6 main sections:
   - **Wiki:** Links to this documentation.
   - **Source Code:** Directs you to the GitHub repository.
 
+---
 ## Map Info Tab
 ### Map Properties
 - **Start Room X/Y:** Defines the starting coordinates of the player within the level.
@@ -58,6 +61,7 @@ The EFSAdvent interface is divided into 6 main sections:
 
 ![grafik](https://github.com/user-attachments/assets/0bd22b63-d032-4ecf-b642-9b8d1720f384)
 
+---
 ## Tile Sheet Tab
 ### Tile Selection
 - **Current Tilesheet:** Specifies which Tile graphics this level uses.
@@ -69,11 +73,10 @@ The EFSAdvent interface is divided into 6 main sections:
 1. Select a tile from the sheet.
 2. Use the mouse to draw directly on the canvas in the highest selected layer.
 
+---
 ## Actors Tab
-
-### Overview
 ![grafik](https://github.com/user-attachments/assets/89820dbb-798a-4f75-9460-6480806e2640)
 
 - **Actors List: (Green)** Lists all actors in this room and displays them on the canvas when active.
 - **Actor Attributes: (Red)** Shows and modifies the properties of the selected actor.
-- **Actor information: (Blue)** Shows information on the current selected Actor and known Actor variables.
+- **Actor information: (Blue)** Displays information about the currently selected Actor and its known Actor variables.
