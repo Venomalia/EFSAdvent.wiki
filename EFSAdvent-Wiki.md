@@ -1,5 +1,3 @@
-# EFSAdvent Wiki
-
 Welcome to the EFSAdvent Wiki!  
 Here you will find comprehensive documentation for using EFSAdvent, a level editor for *Zelda: Four Swords Adventures*.  
 This wiki is divided into several sections to help you get started, learn techniques, and troubleshoot common issues.
