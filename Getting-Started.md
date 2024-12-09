@@ -42,7 +42,7 @@ To edit existing levels from *Zelda: Four Swords Adventures* and test your chang
    - Click on `Extract All Files From ARC` and create a new folder in which you extract the files.
 ![Extract All Files From ARC](https://github.com/user-attachments/assets/a7fad483-0bac-4079-84b8-d7c05ec01cd8)
 
-4. **Extract level file structure:**
+4. **Extract level file structure:**  
 You should now find at least 3 subfolders in your level folder.
 - `bin` Contains actors for each section in this level.
 - `map` Includes level settings and how the individual sections are connected to each other.
