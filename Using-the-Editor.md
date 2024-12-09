@@ -1,0 +1,79 @@
+This guide explains how to use EFSAdvent to create or modify levels for *Zelda: Four Swords Adventures*. The editor provides powerful tools for editing rooms, actors, and map layouts. Below, you will find detailed instructions for each aspect of the editor.
+
+## Editor Overview
+![Overview](https://github.com/user-attachments/assets/a2d615ba-7657-4da3-9737-e1272c41c427)
+
+The EFSAdvent interface is divided into 6 main sections:
+- **[Menu Bar](#menu-bar): (Red)** Contains options for file management, editing, and viewing.
+- **Tabs Panel (Yellow):**
+   - **[Map Info](#map-info-tab):** Allows you to set global properties for the map and manage its room layout.
+   - **[Tile Sheet](#tile-sheet-tab):** Is used to select and place tiles on the room layers.
+   - **[Actors](#actors-tab):** Create and modify Actors in the current room. 
+- **Canvas (Blue):** The main workspace for editing rooms, tiles and actors data.
+- **Layer Box (Bright green):** Allows you to switch between different layers and edit them.
+- **Info Box (Violet):** Displays information and important events..
+- **Working Directory (Green):** Shows the directory in which the level is located.
+
+## Menu Bar
+- **File:**
+  - **New File:** Creates a new level project.
+  - **Open:** Opens an existing level in `.csv` format.
+  - **Save as:** Saves the level at the desired location.
+  - **Export:**
+     - **Level as .arc:** Saves the current level as an `.arc` file, making it ready to be used in the game.
+     - **Map as .png:** Saves the map layout as a `.png` file.
+  - **Import:**
+     - **Room:** Import a room from another level.
+     - **Actors:** Import the actors from a room from another level and add them to the current one.
+  - **Exit:** Closes the editor. Ensure your work is saved before exiting.
+
+- **Edit:**
+  - **Undo / Redo:** Reverses or re-applies the last changes made to tiles or areas.
+  - **Copy / Paste:** Copies and pastes selected elements, such as tiles or actors, within the editor.
+
+- **View:**
+  - **1x Size / 2x Size:** Adjusts the zoom level of the canvas.
+  - **Filter Mode:** Changes how the tiles are displayed, choose between Bilinear, Bicubic and Nearest Neighbor.
+
+- **Help:**
+  - **About:** Provides information about the editor.
+  - **Wiki:** Links to this documentation.
+  - **Source Code:** Directs you to the GitHub repository.
+
+## Map Info Tab
+### Map Properties
+- **Start Room X/Y:** Defines the starting coordinates of the player within the level.
+- **BG Music:** Sets the initial background music for the map.
+- **Tile Sheet:** Specifies which Tile graphics this level uses.
+- **NPC Sheet:** Specifies which special Actors graphics this level uses..
+- **Overlay:** Determines which overlay graphic is placed over the TV screen.
+- **Disallow Tingle:** if set to 1, Tingle cannot appear in this level.
+
+### Layout of Rooms in Map
+- **Selected Room:** Choose the room to load, set or remove.
+- **New:** Creates a new empty room at the current marked location.
+- **Remove:** Removes the currently selected room from the map layout.
+- **Set:** Sets the selected room number to the marked position in the map layout.
+- **Load:** Load the current room to edit it.
+
+![grafik](https://github.com/user-attachments/assets/0bd22b63-d032-4ecf-b642-9b8d1720f384)
+
+## Tile Sheet Tab
+### Tile Selection
+- **Current Tilesheet:** Specifies which Tile graphics this level uses.
+- **Tile Brush Size:** Adjust the size of the tile placement tool.
+- **Brush:** Paint tiles directly onto the map.
+- **Copy-Paste:** Copy an existing section of the map and paste it elsewhere.
+
+### Placing Tiles
+1. Select a tile from the sheet.
+2. Use the mouse to draw directly on the canvas in the highest selected layer.
+
+## Actors Tab
+
+### Overview
+![grafik](https://github.com/user-attachments/assets/89820dbb-798a-4f75-9460-6480806e2640)
+
+- **Actors List: (Green)** Lists all actors in this room and displays them on the canvas when active.
+- **Actor Attributes: (Red)** Shows and modifies the properties of the selected actor.
+- **Actor information: (Blue)** Shows information on the current selected Actor and known Actor variables.
