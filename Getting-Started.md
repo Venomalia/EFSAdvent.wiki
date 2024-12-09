@@ -58,6 +58,4 @@ You should now find at least 3 subfolders in your level folder.
    - open the `*_1.csv` file to load the single player version or the `*.csv` for the multiplayer version of the level.   
    ![csv files](https://github.com/user-attachments/assets/ec84d63a-825a-4e13-b975-68f801439973)
 
-## Next Steps
-
 Now that you have EFSAdvent set up, head over to the [Using the Editor](./Using-the-Editor) section to learn about creating and modifying levels.
