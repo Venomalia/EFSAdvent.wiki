@@ -9,9 +9,6 @@ How to download, install, and set up EFSAdvent on your system, including a guide
 
 ### [Using the Editor](./Using-the-Editor)
 A detailed guide to the editor’s interface, tools, and features for creating and modifying levels. This section is divided into:
-- [Creating and Editing Rooms](./Using-the-Editor-Creating-and-Editing-Rooms)
-- [Modifying Actors](./Using-the-Editor-Modifying-Actors)
-- [Adjusting the Map Layout](./Using-the-Editor-Adjusting-the-Map-Layout)
 
 ### [FAQ](./FAQ)
 Answers to frequently asked questions and solutions to common issues.
