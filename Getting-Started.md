@@ -1,5 +1,3 @@
-# Getting Started
-
 Welcome to the Getting Started guide for EFSAdvent!  
 This section will help you set up the editor and start creating or modifying levels for *Zelda: Four Swords Adventures*.
 
