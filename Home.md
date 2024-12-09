@@ -18,7 +18,7 @@ A detailed guide to the editor’s interface, tools, and features for creating a
 ### [FAQ](./FAQ)
 Answers to frequently asked questions and solutions to common issues.
 
-### Community and Contributions
+## Community and Contributions
 We encourage you to join our growing community! Here are some ways to get involved:
 
 - **Join the Discord community:**
