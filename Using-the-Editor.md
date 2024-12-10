@@ -103,6 +103,8 @@ The EFSAdvent interface is divided into 6 main sections:
 - **Add New Actor:** Inserts a new actor at this location.
 - **Paste Here:** Insert the actor that is saved in clipboard at this location.
 
+![grafik](https://github.com/user-attachments/assets/36d4613c-9b1a-4f7e-88e0-454e0ff5244e)
+
 ---
 ## Layer Box
 The layer box consists of **16 layers**, whereby the two layers in a row form one of **8 area layers**, which can be further divided into the **bottom** layers and the **top** layer.  
