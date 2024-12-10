@@ -1,0 +1,51 @@
+# Which functions are not supported by EFSAdvent?
+While EFSAdvent is a powerful tool for working with levels and their structures, there are certain features it does not support yet.  
+Below is a list of unsupported features and alternative tools you can use:
+
+---
+### Editing Textures and Images
+The game saves all image files such as menu graphics, icons, level titles and special actors as `.bti` files.
+
+- **File Locations**:
+  - **timg folder:** In most `.arc` files there is a `timg` folder where all `.bti` files used by the level or screen are located.
+
+- **Recommended Tool**: [GameCube File Tools](https://github.com/LagoLunatic/GCFT/releases).
+
+---
+### Editing In-Game Text and Dialogs
+In-game text such as dialog, descriptions, and UI elements are saved in a `.bmg` file.  
+
+- **File Locations**:  
+  - **Japanese Texts (NTSC-J)**: `files\GC4Sword\msgjp.arc\bmg\gc_four_swords_text_jp.bmg`.  
+  - **English Texts (NTFC)**: `files\GC4Sword_usa\msgus.arc\bmg\gc_four_swords_text_us.bmg`.  
+  - **English Texts (Pal)**: `files\GC4Sword_pal\msgEnglish.arc\gc_four_swords_text_english.bmg`.  
+
+- **Recommended Tool**: [Wiimms SZS Tools](https://szs.wiimm.de/download.html).
+
+---
+### Editing 3D Models and Effects
+3D models, special effects, and visual data for levels are stored in `.bmd` and `.btk` files.
+
+- **File Locations**:
+  - **j3d folder:** In most `.arc` files there is a `J3D` folder where all `.bmd` and `.btk` files used by the level are located.
+
+- **Recommended Tool**: [BrawlCrate](https://github.com/soopercool101/BrawlCrate/releases), [GameCube File Tools](https://github.com/LagoLunatic/GCFT/releases).
+
+---
+### Editing Sprites, Tilesets and Palettes 
+All sprites, tilesets and palettes use a standard **4bpp GBA** format. Sprites and tilesets are located in `sch` folder and sprites `scl` folder in `data.arc`.
+
+- **File Locations**:
+  - **NTSC-J**: `files\GC4Sword\data.arc`.  
+  - **NTFC**: `files\GC4Sword_usa\data.arc`.  
+  - **Pal**: `files\GC4Sword_pal\data.arc`. 
+
+- **Recommended Tool**: [GBA Graphics Editor](https://github.com/laqieer/GBA_Graphics_Editor/releases) .
+
+---
+
+## Why are these features unsupported?
+EFSAdvent focuses on the editing of levels. Support for every file format used by the game would make the tool more complex and is currently beyond its scope. Instead, it is recommended to use specialized tools that are designed for specific file types and editing tasks.
+
+# Have more questions?
+If you need additional help or have further questions, feel free to reach out via the [GitHub](https://github.com/Venomalia/EFSAdvent/issues/new) or join our community on [Discord](https://discord.gg/G2FhAdf5pR).
