@@ -11,6 +11,7 @@ The game saves all image files such as menu graphics, icons, level titles and sp
 
 - **Recommended Tool**: [GameCube File Tools](https://github.com/LagoLunatic/GCFT/releases).
 
+![grafik](https://github.com/user-attachments/assets/fbbb8865-8224-44d3-985b-02818e2be7fd)
 ---
 ### Editing In-Game Text and Dialogs
 In-game text such as dialog, descriptions, and UI elements are saved in a `.bmg` file.  
