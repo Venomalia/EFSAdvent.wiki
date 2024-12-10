@@ -40,7 +40,7 @@ All sprites, tilesets and palettes use a standard **4bpp GBA** format. Sprites a
   - **NTFC**: `files\GC4Sword_usa\data.arc`.  
   - **Pal**: `files\GC4Sword_pal\data.arc`. 
 
-- **Recommended Tool**: [GBA Graphics Editor](https://github.com/laqieer/GBA_Graphics_Editor/releases) .
+- **Recommended Tool**: [GBA Graphics Editor](https://github.com/laqieer/GBA_Graphics_Editor/releases).
 
 ---
 
