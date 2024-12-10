@@ -10,7 +10,7 @@ How to download, install, and set up EFSAdvent on your system, including a guide
 ### [Using the Editor](./Using-the-Editor)
 A detailed guide to the editor’s interface, tools, and features for creating and modifying levels. This section is divided into:
 
-### [FAQ](./FAQ)
+### [FAQ](./FAQ-‐-Frequently-Asked-Questions)
 Answers to frequently asked questions and solutions to common issues.
 
 ## Community and Contributions
