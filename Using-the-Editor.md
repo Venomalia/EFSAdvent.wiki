@@ -89,9 +89,13 @@ The EFSAdvent interface is divided into 6 main sections:
    - **Copy:** Copies the selected actor to the clipboard.
 - **Actor information: (Blue)** Displays information about the currently selected Actor and its known Actor variables.
 
+**Right-click on the canvas** to open a **context menu**; the following options appear:
+- **Add New Actor:** Inserts a new actor at this location.
+- **Paste Here:** Insert the actor that is saved in clipboard at this location.
+
 ---
 ## Layer Box
 The layer box consists of **16 layers**, whereby the two layers in a row form one of **8 area layers**, which can be further divided into the **bottom** layers and the **top** layer.  
-Layers 1-0 and 2-0 are displayed on the **TV** screen all other layers are displayed on the **GBA** screen as required, layers 1-1 and 2-1 are set as **Dark World** and actors on these layers are displayed on the TV as outlines. **Grayed out layers** are present but have no data so yet.  
+Layers 1-0 and 2-0 are displayed on the **TV** screen all other layers are displayed on the **GBA** screen as required, layers 1-1 and 2-1 are set as **Dark World** and actors on these layers are displayed on the TV as outlines. **Grayed out layers** are present but have no data yet.  
 ![areas and bottom and top layer](https://github.com/user-attachments/assets/98c0f470-c429-4181-b525-98a8d01bc2fb)
 
