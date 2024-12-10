@@ -44,11 +44,11 @@ To edit existing levels from *Zelda: Four Swords Adventures* and test your chang
 
 4. **Extract level file structure:**  
 You should now find at least 3 subfolders in your level folder.
-- `bin` Contains actors for each section in this level.
-- `map` Includes level settings and how the individual sections are connected to each other.
-- `szs` Contains the tile layout for each layer.
-- `J3D` Used for Level specific special effects (optional).
-- `timg` Level specific textures for special actors that can only be displayed on the TV (optional).
+- `bin`: Contains actors for each room in this level.
+- `map`: Includes level settings and how the individual Rooms are connected to each other.
+- `szs`: Contains the tile layout for each room layer.
+- `J3D` **(optional)**: Used for level-specific special effects that can only be displayed on the TV.
+- `timg` **(optional)**: Stores level-specific textures for special actors that can only be displayed on the TV.
 
 ### Open Level Files in EFSAdvent
 
