@@ -11,7 +11,7 @@ The EFSAdvent interface is divided into 6 main sections:
    - **[Tile Sheet](#tile-sheet-tab):** Is used to select and place tiles on the room layers.
    - **[Actors](#actors-tab):** Create and modify Actors in the current room. 
 - **Canvas (Blue):** The main workspace for editing rooms, tiles and actors data.
-- **Layer Box (Bright green):** Allows you to switch between different layers and edit them.
+- **[Layer Box](#layer-box) (Bright green):** Allows you to switch between different layers and edit them.
 - **Info Box (Violet):** Displays information and important events..
 - **Working Directory (Green):** Shows the directory in which the level is located.
 
@@ -88,3 +88,10 @@ The EFSAdvent interface is divided into 6 main sections:
    - **Delete:** Deletes the selected actor from the Actor list.
    - **Copy:** Copies the selected actor to the clipboard.
 - **Actor information: (Blue)** Displays information about the currently selected Actor and its known Actor variables.
+
+---
+## Layer Box
+The layer box consists of **16 layers**, whereby the two layers in a row form one of **8 area layers**, which can be further divided into the **bottom** layers and the **top** layer.  
+Layers 1-0 and 2-0 are displayed on the **TV** screen all other layers are displayed on the **GBA** screen as required, layers 1-1 and 2-1 are set as **Dark World** and actors on these layers are displayed on the TV as outlines. **Grayed out layers** are present but have no data so yet.  
+![areas and bottom and top layer](https://github.com/user-attachments/assets/98c0f470-c429-4181-b525-98a8d01bc2fb)
+
