@@ -49,7 +49,7 @@ The EFSAdvent interface is divided into 6 main sections:
 - **BG Music:** Sets the initial background music for the map.
 - **Tile Sheet:** Specifies which Tile graphics this level uses.
 - **NPC Sheet:** Specifies which special Actors graphics this level uses..
-- **Overlay:** Determines which overlay graphic is placed over the TV screen.
+- **Overlay:** Determines which overlay filter graphic is placed over the TV screen.
 - **Disallow Tingle:** if set to 1, Tingle cannot appear in this level.
 
 ### Layout of Rooms in Map
@@ -63,15 +63,25 @@ The EFSAdvent interface is divided into 6 main sections:
 
 ---
 ## Tile Sheet Tab
+![Set Tiles](https://github.com/user-attachments/assets/498436a2-abed-4a8b-bd1f-c0aca7949d26)
+
 ### Tile Selection
 - **Current Tilesheet:** Specifies which Tile graphics this level uses.
 - **Tile Brush Size:** Adjust the size of the tile placement tool.
 - **Brush:** Paint tiles directly onto the map.
-- **Copy-Paste:** Copy an existing section of the map and paste it elsewhere.
+- **Copy/Paste:** Copy an existing section of the map and paste it elsewhere.
 
 ### Placing Tiles
-1. Select a tile from the sheet.
-2. Use the mouse to draw directly on the canvas in the highest selected layer.
+1. Select a tile from the sheet or Right-click on the canvas.
+2. Use the left mouse button to draw directly on the canvas in the highest selected layer.
+
+### Copy-Paste Tiles
+1. Select the **Copy/Paste** tool.
+2. **Hold** down the **left mouse button** and drag across the canvas to select the area you want to copy.
+3. Press **Ctrl+C** to copy the selected area to the clipboard.
+4. Move to the desired position and press **Ctrl+V** to paste it.
+
+![Copy-Paste Tiles](https://github.com/user-attachments/assets/74c631ce-7ce4-4477-b03d-1728577071a5)
 
 ---
 ## Actors Tab
