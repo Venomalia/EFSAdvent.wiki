@@ -4,13 +4,13 @@ This wiki is divided into several sections to help you get started, learn techni
 
 ## Sections
 
-### [Getting Started](./Getting-Started)
+- **[Getting Started](./Getting-Started)**  
 How to download, install, and set up EFSAdvent on your system, including a guide for importing levels from the game.
 
-### [Using the Editor](./Using-the-Editor)
+- **[Using the Editor](./Using-the-Editor)**  
 A detailed guide to the editor’s interface, tools, and features for creating and modifying levels. This section is divided into:
 
-### [FAQ](./FAQ-‐-Frequently-Asked-Questions)
+- **[FAQ](./FAQ-‐-Frequently-Asked-Questions)**  
 Answers to frequently asked questions and solutions to common issues.
 
 ## Community and Contributions
