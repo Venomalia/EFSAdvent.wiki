@@ -48,5 +48,10 @@ All sprites, tilesets and palettes use a standard **4bpp GBA** format. Sprites a
 ## Why are these features unsupported?
 EFSAdvent focuses on the editing of levels. Support for every file format used by the game would make the tool more complex and is currently beyond its scope. Instead, it is recommended to use specialized tools that are designed for specific file types and editing tasks.
 
+# Why do most level 8 bushes have underneath the map?
+Each room layer is 32x32 tiles in size, but only 32x24 tiles are visible on the TV screen. It is likely that the original level designers used the extra 8 tiles as a buffer zone or spacer to better estimate and align the level’s overall layout.  
+![8 bushes](https://github.com/user-attachments/assets/fd3b40ad-1c37-4089-b5eb-ab9b977b0144)
+
+
 # Have more questions?
 If you need additional help or have further questions, feel free to reach out via the [GitHub](https://github.com/Venomalia/EFSAdvent/issues/new) or join our community on [Discord](https://discord.gg/G2FhAdf5pR).
