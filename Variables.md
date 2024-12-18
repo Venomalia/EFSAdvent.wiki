@@ -66,10 +66,10 @@ We will use the following actors: **Enemy Annihilation Switch** (ZNSW), **Panel 
 
 #### 1. Place the Actors
 Open the Actors Tab and add the required actors:
-- ZNSW (Enemy Annihilation Switch): This triggers the event when all enemies are defeated.
-- PNPC (Panel Rewriting NPC): This will change the tile to a treasure chest once triggered.
-- TKRA (Treasure Chest): Represents the actual treasure chest and determines the contents.
-- Enemies: Add actors to represent enemies in the room (e.g., OKTA (Octoroks) or SLR1(Sword Soldier)). Place them as needed.
+- **ZNSW** (Enemy Annihilation Switch): This triggers the event when all enemies are defeated.
+- **PNPC** (Panel Rewriting NPC): This will change the tile to a treasure chest once triggered.
+- **TKRA** (Treasure Chest): Represents the actual treasure chest and determines the contents.
+- **Enemies**: Add actors to represent enemies in the room (e.g., OKTA (Octoroks) or SLR1(Sword Soldier)). Place them as needed.
 
 ![grafik](https://github.com/user-attachments/assets/7c97fe15-509d-46a1-92f9-0f0c1ce9fa51)  
 - `ZNSW, L:0, X:0, Y:0, V:0,0,0,0.`
@@ -88,7 +88,7 @@ Open the Actors Tab and add the required actors:
 
 **TKRA (Treasure Chest):**
 - Set Variable 4 to the desired chest contents. For example, 16 for a key.
-- Make sure that **TKRA and PNPC** are placed on the **same tile**.  
+- Ensure that **TKRA and PNPC** are placed on the **same tile**.
 ![grafik](https://github.com/user-attachments/assets/ad80f0d4-62e6-4581-b593-3b392dda362c)
 - `ZNSW, L:0, X:0, Y:0, V:8,0,0,0.`
 - `PNPC, L:0, X:0, Y:0, V:12,0,0,48.`
