@@ -88,7 +88,7 @@ Open the Actors Tab and add the required actors:
 
 **TKRA (Treasure Chest):**
 - Set Variable 4 to the desired chest contents. For example, 16 for a key.
-- Ensure that **TKRA and PNPC** are placed on the **same tile**.
+- Ensure that **TKRA and PNPC** are placed on the **same tile**.  
 ![grafik](https://github.com/user-attachments/assets/ad80f0d4-62e6-4581-b593-3b392dda362c)
 - `ZNSW, L:0, X:0, Y:0, V:8,0,0,0.`
 - `PNPC, L:0, X:0, Y:0, V:12,0,0,48.`
