@@ -40,14 +40,63 @@ There are **31** global variables per map, each of which can be either **on** or
 ### Turning on a Torch with a Switch
 This tutorial walks you through the process of linking a **Switch** (SWTH) to a **Torch** (TRCH) so that the torch lights up when the switch is activated.
 
-1. Place the Tiles
+#### 1. Place the Tiles
 Select the Tile Sheet tab in the left panel and place a **torch** and a **switch** tile on the canvas.  
 ![torch and a switch tile](https://github.com/user-attachments/assets/5692ab40-4d3f-4467-a6bc-c4a0b6363c67)
-2. Place the Actors
+#### 2. Place the Actors
 Open the Actors Tab and Right-click on the canvas to add a new Actors, add a **SWTH**(switch) and **TRCH**(torch) a Actor.  
 ![SWTH and TRCH a Actor](https://github.com/user-attachments/assets/acaa8900-6086-4d84-9d89-57830d522735)
-3. Configure the Actor Variables
+- `SWTH, L:0, X:0, Y:0, V:0,0,0,0.`
+- `TRCH, L:0, X:0, Y:0, V:0,0,0,0.`   
+#### 3. Configure the Actor Variables
+1. Select the SWTH actor on the canvas.
+2. Set Variable 1a to 1.
+3. Repeat the same step for the TRCH actor.
 Select the **SWTH** Actor in the canvas and set **Variable 1a** to 1 and do the same with the **TRCH** Actor.  
 ![Set Actor Variables 1a](https://github.com/user-attachments/assets/dd3ecebf-3af0-46ca-a63c-45bf9cbd2154)
+- `SWTH, L:0, X:0, Y:0, V:8,0,0,0.`
+- `TRCH, L:0, X:0, Y:0, V:8,0,0,0.`  
 #### Result
+When you interact with the switch in-game, it will light up the torch.  
 ![Switching on the torch with a switch](https://github.com/user-attachments/assets/715e8686-ba4a-4184-9076-c1a517228255)
+
+### Making a Treasure Chest Appear After Defeating All Enemies
+This tutorial will guide you through creating a scenario where a treasure chest appears after all enemies in a room are defeated.  
+We will use the following actors: **Enemy Annihilation Switch** (ZNSW), **Panel Rewriting** (PNPC), and **Treasure Chest**(TKRA).
+
+#### 1. Place the Actors
+Open the Actors Tab and add the required actors:
+- ZNSW (Enemy Annihilation Switch): This triggers the event when all enemies are defeated.
+- PNPC (Panel Rewriting NPC): This will change the tile to a treasure chest once triggered.
+- TKRA (Treasure Chest): Represents the actual treasure chest and determines the contents.
+- Enemies: Add actors to represent enemies in the room (e.g., OKTA (Octoroks) or SLR1(Sword Soldier)). Place them as needed.
+
+![grafik](https://github.com/user-attachments/assets/7c97fe15-509d-46a1-92f9-0f0c1ce9fa51)  
+- `ZNSW, L:0, X:0, Y:0, V:0,0,0,0.`
+- `PNPC, L:0, X:0, Y:0, V:0,0,0,0.`
+- `TKRA, L:0, X:0, Y:0, V:0,0,0,0.`
+- `OKTA, L:0, X:0, Y:0, V:0,0,0,0.`
+
+#### 2. Configure the Actor Variables
+**ZNSW (Enemy Annihilation Switch):**
+- Set **Variable 1a to 1** to activate a local variable when all enemies are defeated.
+
+**PNPC (Panel Rewriting NPC):**
+- Set **Variable 1a to 1** (to match the variable set by **ZNSW**).
+- Set **Variable 1b to 4** So that the chest appears with dust particles.**
+- Set **Variable 4 to 48** to display the treasure chest tile when activated.
+
+**TKRA (Treasure Chest):**
+- Set Variable 4 to the desired chest contents. For example, 16 for a key.
+- Make sure that **TKRA and PNPC** are placed on the **same tile**.  
+![grafik](https://github.com/user-attachments/assets/ad80f0d4-62e6-4581-b593-3b392dda362c)
+- `ZNSW, L:0, X:0, Y:0, V:8,0,0,0.`
+- `PNPC, L:0, X:0, Y:0, V:12,0,0,48.`
+- `TKRA, L:0, X:0, Y:0, V:0,0,0,16.`
+
+#### Result
+When all enemies are defeated:
+1. The **ZNSW** switch triggers and sets Local Variable 1.
+2. The **PNPC** actor changes the tile to a treasure chest.
+3. The player can interact with the chest **TKRA** to collect the item.
+![051303_zeldatt_ss_GBA05](https://github.com/user-attachments/assets/42b00daa-8ccb-4be2-9165-2e8d883732ce)
