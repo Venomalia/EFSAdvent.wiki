@@ -8,7 +8,10 @@ This wiki is divided into several sections to help you get started, learn techni
 How to download, install, and set up EFSAdvent on your system, including a guide for importing levels from the game.
 
 - **[Using the Editor](./Using-the-Editor)**  
-A detailed guide to the editor’s interface, tools, and features for creating and modifying levels. This section is divided into:
+A detailed guide to the editor’s interface, tools, and features for creating and modifying levels.
+
+- **[Variables](./Variables)**  
+Explains the different types of variables in FSA and their roles in level design.
 
 - **[FAQ](./FAQ-‐-Frequently-Asked-Questions)**  
 Answers to frequently asked questions and solutions to common issues.
