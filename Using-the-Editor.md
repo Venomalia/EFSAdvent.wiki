@@ -76,13 +76,11 @@ The EFSAdvent interface is divided into 6 main sections:
 2. Use the left mouse button to draw directly on the canvas in the highest selected layer.
 
 ### Copy-Paste Tiles
-1. Select the **Copy/Paste** tool.
-2. **Hold** down the **left mouse button** and drag across the canvas to select the area you want to copy.
-3. Press **Ctrl+C** to copy the selected area to the clipboard.
-4. Move to the desired position and press **Ctrl+V** to paste it.
+1. Right-click on the canvas, **hold** the right mouse button, and drag across the area you want to copy.
+2. Release the right mouse button to copy the selected area.
+3. Use the left mouse button to paste the tiles directly onto the canvas, placing them in the topmost selected layer.
 
-![Copy-Paste Tiles](https://github.com/user-attachments/assets/74c631ce-7ce4-4477-b03d-1728577071a5)
-
+![Copy-Paste Tiles](https://github.com/user-attachments/assets/3022bb49-c1ce-4ad7-a85f-64ecb75c3e5e)
 ---
 ## Actors Tab
 ![grafik](https://github.com/user-attachments/assets/89820dbb-798a-4f75-9460-6480806e2640)
