@@ -23,15 +23,17 @@ The EFSAdvent interface is divided into 6 main sections:
   - **Save as:** Saves the level at the desired location.
   - **Export:**
      - **Level as .arc:** Saves the current level as an `.arc` file, making it ready to be used in the game.
+     - **Room as .tmx:** Saves the current room as a [Tiled](https://www.mapeditor.org/) TMX Map.
+     - **View as .png:** Saves the current room view as a `.png` file.
      - **Map as .png:** Saves the map layout as a `.png` file.
   - **Import:**
+     - **Room from .tmx:** Import a room from a [Tiled](https://www.mapeditor.org/) TMX Map.
      - **Room:** Import a room from another level.
      - **Actors:** Import the actors from a room from another level and add them to the current one.
   - **Exit:** Closes the editor. Ensure your work is saved before exiting.
 
 - **Edit:**
   - **Undo / Redo:** Reverses or re-applies the last changes made to tiles or areas.
-  - **Copy / Paste:** Copies and pastes selected elements, such as tiles or actors, within the editor.
 
 - **View:**
   - **1x Size / 2x Size:** Adjusts the zoom level of the canvas.
