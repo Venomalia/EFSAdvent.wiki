@@ -26,6 +26,9 @@ The EFSAdvent interface is divided into 6 main sections:
      - **Room as .tmx:** Saves the current room as a [Tiled](https://www.mapeditor.org/) TMX Map.
      - **View as .png:** Saves the current room view as a `.png` file.
      - **Map as .png:** Saves the map layout as a `.png` file.
+     - **Map as .png and Actors:** Saves the map layout with Actors as a `.png` file.
+     - **All rooms as .png:** Saves the map rooms and layer as a `.png` file.
+     - **All rooms as .png and Actors:** Saves the map rooms and layer with Actors as a `.png` file.
   - **Import:**
      - **Room from .tmx:** Import a room from a [Tiled](https://www.mapeditor.org/) TMX Map.
      - **Room:** Import a room from another level.
