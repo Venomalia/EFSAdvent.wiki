@@ -88,7 +88,7 @@ The EFSAdvent interface is divided into 6 main sections:
 ![Copy-Paste Tiles](https://github.com/user-attachments/assets/3022bb49-c1ce-4ad7-a85f-64ecb75c3e5e)
 ---
 ## Actors Tab
-![grafik](https://github.com/user-attachments/assets/89820dbb-798a-4f75-9460-6480806e2640)
+![grafik](https://github.com/user-attachments/assets/87f0bb9b-e51c-4330-8fda-2024a0a9958d)
 
 - **Actors List: (Green)** Lists all actors in this room and displays them on the canvas when active.
    - **Level Actors selection:** Selects all actors on the selected layer.
@@ -97,13 +97,11 @@ The EFSAdvent interface is divided into 6 main sections:
    - **Actor:** Specifies the type of actor.
    - **Appear om Layer:** Specifies on which of the layers the actor appears.
    - **Coridinates X/Y:** Defines the position of the actor on the canvas.
-   - **Actor variables:** Each actor has 4 bytes of data that determine the behavior, EFSAdvent offers different views and automatically selects the best one for the actor.
+   - **Actor variables and Fields:** Each actor can have additional variables that determine the behavior of the actor, for known properties can be edited via the fields.
    - **Delete:** Deletes the selected actor from the Actor list.
    - **Copy:** Copies the selected actor to the clipboard.
-- **Actor information: (Blue)** Displays information about the currently selected Actor and its known Actor variables.
 
 **Right-click on the canvas** to open a **context menu**; the following options appear:
-- **Add New Actor:** Inserts a new actor at this location.
 - **Paste Here:** Insert the actor that is saved in clipboard at this location.
 
 ![grafik](https://github.com/user-attachments/assets/36d4613c-9b1a-4f7e-88e0-454e0ff5244e)
