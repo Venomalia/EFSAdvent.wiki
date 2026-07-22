@@ -21,7 +21,7 @@ We encourage you to join our growing community! Here are some ways to get involv
 
 - **Join the Discord community:**
    - Discuss everything related to *Zelda: Four Swords*, share modding projects, and find others for netplay via Dolphin.  
-[![Discord](https://img.shields.io/badge/Discord-Four_Swords_Plus-blue?logo=Discord&logoColor=fff)](https://discord.gg/G2FhAdf5pR)
+[![Discord](https://img.shields.io/badge/Discord-Four_Swords_Plus-blue?logo=Discord&logoColor=fff)](https://discord.gg/bKTMyrFXhr)
 
 - **GitHub Contributions:**
   - Report bugs or suggest new features by creating [issues](https://github.com/Venomalia/EFSAdvent/issues).
