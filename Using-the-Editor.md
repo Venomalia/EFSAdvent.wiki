@@ -3,8 +3,8 @@ The editor provides powerful tools for editing rooms, actors, and map layouts. B
 
 ## Editor Overview
 
-![Overview](https://github.com/user-attachments/assets/fb1a5c4d-1c8c-4e60-99c8-9df390521116)
-![Overview Old](https://github.com/user-attachments/assets/a2d615ba-7657-4da3-9737-e1272c41c427)
+<img width="957" height="607" alt="Overview" src="https://github.com/user-attachments/assets/5ce23455-96c9-43cf-b8ab-70fb6c6c5d9d" />
+
 
 The EFSAdvent interface is divided into 6 main sections:
 - **[Menu Bar](#menu-bar): (Red)** Contains options for file management, editing, and viewing.
@@ -28,9 +28,7 @@ The EFSAdvent interface is divided into 6 main sections:
      - **Room as .tmx:** Saves the current room as a [Tiled](https://www.mapeditor.org/) TMX Map.
      - **View as .png:** Saves the current room view as a `.png` file.
      - **Map as .png:** Saves the map layout as a `.png` file.
-     - **Map as .png and Actors:** Saves the map layout with Actors as a `.png` file.
      - **All rooms as .png:** Saves the map rooms and layer as a `.png` file.
-     - **All rooms as .png and Actors:** Saves the map rooms and layer with Actors as a `.png` file.
   - **Import:**
      - **Room from .tmx:** Import a room from a [Tiled](https://www.mapeditor.org/) TMX Map.
      - **Room:** Import a room from another level.
@@ -58,7 +56,7 @@ The EFSAdvent interface is divided into 6 main sections:
   - **Source Code:** Directs you to the GitHub repository.
 
 ## Map Info Tab
-- **in newer versions of the editor that load .arc files you can select between the multi player and single player version of the levels with new buttons**
+- **in newer versions of the editor you can select between the multi player and single player version of the levels with new buttons**
 
 ### Map Properties
 - **Start Room X/Y:** Defines the starting coordinates of the player within the level.
@@ -142,9 +140,8 @@ The EFSAdvent interface is divided into 6 main sections:
 
 **Right-click on the canvas** to open a **context menu**; the following options appear:
 - **Paste Here:** Insert the actor that is saved in clipboard at this location.
-- In the Newer Versions of the Editor the add new actor button was replaced with a selection of category to choose from with lists of actors just choose the actor from the category and it is placed right where your mouse cursor is.
 
-![Copy and Paste graphic](https://github.com/user-attachments/assets/36d4613c-9b1a-4f7e-88e0-454e0ff5244e)
+<img width="177" height="218" alt="grafik" src="https://github.com/user-attachments/assets/b7cfab0e-7129-4909-8d25-16c896cd8353" />
 
 ---
 ## Layer Box
