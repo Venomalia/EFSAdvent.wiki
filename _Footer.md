@@ -1,1 +1,1 @@
-✧ [Main](https://github.com/Venomalia/EFSAdvent) ✧ [Wiki](https://github.com/Venomalia/EFSAdvent/wiki) ✧ [Discord](https://discord.gg/G2FhAdf5pR) ✧
+✧ [Main](https://github.com/Venomalia/EFSAdvent) ✧ [Wiki](https://github.com/Venomalia/EFSAdvent/wiki) ✧ [Discord](https://discord.com/invite/bKTMyrFXhr) ✧
