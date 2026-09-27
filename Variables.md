@@ -51,13 +51,11 @@ Open the Actors Tab and Right-click on the canvas to add a new Actors, add a **S
 - `TRCH, L:0, X:0, Y:0, V:0,0,0,0.`   
 
 **3. Configure the Actor Variables**  
-1. Select the SWTH actor on the canvas.
-2. Set Variable 1a to 1.
-3. Repeat the same step for the TRCH actor.
-Select the **SWTH** Actor in the canvas and set **Variable 1a** to 1 and do the same with the **TRCH** Actor.  
-![Set Actor Variables 1a](https://github.com/user-attachments/assets/dd3ecebf-3af0-46ca-a63c-45bf9cbd2154)
-- `SWTH, L:0, X:0, Y:0, V:8,0,0,0.`
-- `TRCH, L:0, X:0, Y:0, V:8,0,0,0.`  
+1. Select the SWTH actor on the canvas and set the Trigger to 1.
+<img width="177" height="334" alt="grafik" src="https://github.com/user-attachments/assets/61e07b13-76b9-4342-881b-8df87155ab7a" />
+
+2. Select the TRCH actor and set it to the same value.
+<img width="192" height="271" alt="grafik" src="https://github.com/user-attachments/assets/c25eaa60-7367-42a5-98dd-6859e61936cd" />  
 
 **Result**   
 When you interact with the switch in-game, it will light up the torch.  
@@ -82,15 +80,20 @@ Open the Actors Tab and add the required actors:
 - `OKTA, L:0, X:0, Y:0, V:0,0,0,0.`
 
 **2. Configure the Actor Variables**  
-- **ZNSW (Enemy Annihilation Switch):**
-  - Set **Variable 1a to 1** to activate a local variable when all enemies are defeated.
-- **PNPC (Panel Rewriting NPC):**
-  - Set **Variable 1a to 1** (to match the variable set by **ZNSW**).
-  - Set **Variable 1b to 4** So that the chest appears with dust particles.**
-  - Set **Variable 4 to 48** to display the treasure chest tile when activated.
+- **Set ZNSW (Enemy Annihilation Switch):**
+  - Set **Variable** to 1.
+<img width="185" height="339" alt="grafik" src="https://github.com/user-attachments/assets/a7692428-0b12-49d2-a153-bf5bbde7081d" />
+
+- ** Set PNPC (Panel Rewriting NPC):**
+  - Set **Variable** (to match the variable set by **ZNSW**).
+  - Set **Tile Value** to 48 to display the treasure chest tile when activated.
+<img width="171" height="459" alt="grafik" src="https://github.com/user-attachments/assets/e678a615-04f6-497f-a974-082a5a4bc1d8" />
+
 - **TKRA (Treasure Chest):**
-  - Set Variable 4 to the desired chest contents. For example, 16 for a key.
+  - Set to the desired chest contents. For example, 16 for a key.
   - Ensure that **TKRA and PNPC** are placed on the **same tile**.
+<img width="179" height="216" alt="grafik" src="https://github.com/user-attachments/assets/28b39a30-db74-4125-9c9e-860a1ded570e" />
+
 
 ![grafik](https://github.com/user-attachments/assets/ad80f0d4-62e6-4581-b593-3b392dda362c)
 - `ZNSW, L:0, X:0, Y:0, V:8,0,0,0.`
