@@ -150,6 +150,26 @@ Layers 1-0 and 2-0 are displayed on the **TV** screen all other layers are displ
 ![areas and bottom and top layer](https://github.com/user-attachments/assets/98c0f470-c429-4181-b525-98a8d01bc2fb)
 
 ---
+### Importing and Exporting Levels
+
+1. **Importing Levels Into The Editor:**
+     - 'Open the File Sub Menu'
+     - 'Click on the Open Option it will open the Windows or Whatever OS you're using File Explorer Find and Open File Menu'
+     - 'find the arc file you want to open into the editor and click open or click the file two times and now the level is loaded into the editor'
+     - 'have fun making changes :)'
+
+2. **Exporting Levels Out Of The Editor To Play:**
+     - 'Open the File Sub Menu'
+     - 'Click on the Open Option it will open the Windows or Whatever OS you're using File Explorer Find and Save File Menu'
+     - 'Click on the arc file you want to replace and click save or click the file two times then it will replace it in the games filesystem'
+     - 'And now your level is in the game now you can play test it and share it with others have fun with whatever you made 👍'
+
+3. **Playing them levels in game:**
+     - 'Locate the main.dol File inside of you're Exported Zelda Four Swords Adventures Files and Open it in the Dolphin Emulator'
+     - 'And the Dolphin Emulator will see it as a ISO and Run the Game with the Exported Files so you don't have to Compress the Files back into a ISO'
+     - 'Hope you have fun with what you made and that this tutorial was useful to you 😄'
+
+---
 ## Removed Features here for Archiving
 - ** Menu Bar:**
      - **Export:**
