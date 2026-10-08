@@ -14,8 +14,14 @@ There are three main types of variables, each serving a different purpose:
 - To specify which local variables **activate** this actor.
 
 # Local variables (Room)
+
 **Local Variables** are variables that are valid **within a single room**. They allow for room-specific events and actions to be controlled.
+
 There are **31** local variables per room, each of which can be either **on** or **off**.
+
+* **Variable 0** is always **on** and cannot be changed.
+* **Variables 1–15** are reset to **off** when leaving the room.
+* **Variables 16–31** retain their current state when leaving the room.
 
 **Functionality:**  
 - Local variables can be **set** or **retrieved** by specific actors.
