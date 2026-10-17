@@ -45,13 +45,13 @@ All sprites, tilesets and palettes use a standard **4bpp GBA** format. Sprites a
 
 --- 
 ### How to Extract Level Arc Files
-1 **Extract Level ARC Files:**
+Step 1 **Extract Level ARC Files:**
    - Open [GameCube File Tools](https://github.com/LagoLunatic/GCFT/releases).
-   - Open the `RARC Sub Menu and click import RARC file` and select the level arc file or drag and drop the level arc file you want to change.
-   - Click on `Extract All Files From ARC` and create a new folder in which you extract the files.
+   - Open the RARC Archives Sub Menu and click `Import RARC` and select the level arc file or drag and drop the level arc file you want to change.
+   - Click on `Extract All Files From RARC` and create a new folder in which you extract the files.
 ![Extract All Files From ARC](https://github.com/user-attachments/assets/a7fad483-0bac-4079-84b8-d7c05ec01cd8)
 
-2 **Extract level file structure:**  
+Step 2 **Extract level file structure:**  
 You should now find at least 3 subfolders in your level folder.
 - `bin`: Contains actors for each room in this level.
 - `map`: Includes level settings and how the individual Rooms are connected to each other.
